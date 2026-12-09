@@ -380,8 +380,8 @@ importers:
         specifier: 0.445.0
         version: 0.445.0(react@18.2.0)
       mapbox-gl:
-        specifier: 3.34.1
-        version: 3.34.1
+        specifier: 3.36.1
+        version: 3.36.1
       next:
         specifier: 14.2.35
         version: 14.2.35(react-dom@18.2.0)(react@18.2.0)
@@ -405,7 +405,7 @@ importers:
         version: 14.4.1(react@18.2.0)
       react-map-gl:
         specifier: 7.1.9
-        version: 7.1.9(mapbox-gl@3.34.1)(react-dom@18.2.0)(react@18.2.0)
+        version: 7.1.9(mapbox-gl@3.36.1)(react-dom@18.2.0)(react@18.2.0)
       sharp:
         specifier: 0.32.6
         version: 0.32.6
@@ -11995,8 +11995,8 @@ packages:
       tmpl: 1.0.5
     dev: false
 
-  /mapbox-gl@3.34.1:
-    resolution: {integrity: sha512-r4UbcZyEljltuMkMoHhwBSpbWnflHKFBUAfhvjEGxlR2mBjNxI0OBFzrr4AlbHsXnMVPMCWAvdHD5HWtMThWPg==}
+  /mapbox-gl@3.36.1:
+    resolution: {integrity: sha512-u63tzNky/o/jGaWEVQaq4EcZbHZ2kNwLngRvoPcxygqWibwq2s2D8BiauAg4BIc9kWoo4mdSyuNbYZ1KBuQrHw==}
     dev: false
 
   /marked@7.0.4:
@@ -13999,7 +13999,7 @@ packages:
     resolution: {integrity: sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg==}
     dev: false
 
-  /react-map-gl@7.1.9(mapbox-gl@3.34.1)(react-dom@18.2.0)(react@18.2.0):
+  /react-map-gl@7.1.9(mapbox-gl@3.36.1)(react-dom@18.2.0)(react@18.2.0):
     resolution: {integrity: sha512-KsCc8Gyn05wVGlHZoopaiiCr0RCAQ6LDISo5sEy1/pV/d7RlozkF946tiX7IgyijJQMRujHol5QdwUPESjh73w==}
     peerDependencies:
       mapbox-gl: '>=1.13.0'
@@ -14014,7 +14014,7 @@ packages:
     dependencies:
       '@maplibre/maplibre-gl-style-spec': 19.3.3
       '@types/mapbox-gl': 3.1.0
-      mapbox-gl: 3.34.1
+      mapbox-gl: 3.36.1
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
     dev: false
