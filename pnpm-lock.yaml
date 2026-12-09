@@ -29,7 +29,7 @@ importers:
         version: 4.1.1(react@18.2.0)
       '@hookform/resolvers':
         specifier: 3.10.0
-        version: 3.10.0(react-hook-form@7.91.0)
+        version: 3.10.0(react-hook-form@7.93.0)
       '@ramble/api':
         specifier: workspace:*
         version: link:../../packages/api
@@ -184,8 +184,8 @@ importers:
         specifier: 18.2.0
         version: 18.2.0(react@18.2.0)
       react-hook-form:
-        specifier: 7.91.0
-        version: 7.91.0(@types/react@18.3.32)(react@18.2.0)
+        specifier: 7.93.0
+        version: 7.93.0(@types/react@18.3.32)(react@18.2.0)
       react-native:
         specifier: 0.73.6
         version: 0.73.6(@babel/core@7.29.17)(@babel/preset-env@7.29.17)(react@18.2.0)
@@ -3864,12 +3864,12 @@ packages:
       '@hapi/hoek': 9.3.0
     dev: false
 
-  /@hookform/resolvers@3.10.0(react-hook-form@7.91.0):
+  /@hookform/resolvers@3.10.0(react-hook-form@7.93.0):
     resolution: {integrity: sha512-79Dv+3mDF7i+2ajj7SkypSKHhl1cbln1OGavqrsF7p6mbUv11xpqpacPsGDCTRvCSjEEIez2ef1NveSVL3b0Ag==}
     peerDependencies:
       react-hook-form: ^7.0.0
     dependencies:
-      react-hook-form: 7.91.0(@types/react@18.3.32)(react@18.2.0)
+      react-hook-form: 7.93.0(@types/react@18.3.32)(react@18.2.0)
     dev: false
 
   /@ide/backoff@1.0.0:
@@ -13975,8 +13975,8 @@ packages:
       react: 18.2.0
     dev: false
 
-  /react-hook-form@7.91.0(@types/react@18.3.32)(react@18.2.0):
-    resolution: {integrity: sha512-5BEBUnCBwa28AFXYTYmOaB/+CSpJ/+CWVASHEvIGUzFdHyUiPHeRhG7r5hOZ8nZi0yP7pbHdFNXO/p31EKTJFQ==}
+  /react-hook-form@7.93.0(@types/react@18.3.32)(react@18.2.0):
+    resolution: {integrity: sha512-2SOCGeOwo6l9e9ztFj43WaqfxHYmum0hPtESqbfLxMJVdcDtHk6SU0Jp5ErBDNYilCO6hRJeMu79cqZuMQAhsA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@types/react': '*'
