@@ -49,7 +49,7 @@
     "dayjs": "1.11.23",
     "isbot": "latest",
     "lucide-react": "0.445.0",
-    "mapbox-gl": "3.36.1",
+    "mapbox-gl": "3.37.0",
     "next": "14.2.35",
     "posthog-js": "1.458.6",
     "pretty-cache-header": "1.0.0",
