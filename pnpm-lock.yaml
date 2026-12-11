@@ -386,8 +386,8 @@ importers:
         specifier: 14.2.35
         version: 14.2.35(react-dom@18.2.0)(react@18.2.0)
       posthog-js:
-        specifier: 1.458.7
-        version: 1.458.7(@types/react@18.3.32)(react@18.2.0)
+        specifier: 1.458.8
+        version: 1.458.8(@types/react@18.3.32)(react@18.2.0)
       pretty-cache-header:
         specifier: 1.0.0
         version: 1.0.0
@@ -13581,8 +13581,8 @@ packages:
       source-map-js: 1.3.0
     dev: true
 
-  /posthog-js@1.458.7(@types/react@18.3.32)(react@18.2.0):
-    resolution: {integrity: sha512-DWuNoduaetUJlI20nRwXnb+qGrS/zVHDGBt74PO5JSaW4GWbMLDsu3VS+87OBOuVbfK8i7wZoBEHX6EOhk6g1A==}
+  /posthog-js@1.458.8(@types/react@18.3.32)(react@18.2.0):
+    resolution: {integrity: sha512-h7f7l+j9ZpiOhmPuufwHTtLBeWoJLhtla9T9P4D0moJ6ciHNcBWay/s0rF5uWaNxo0h/L2tbmMbrmJIroFm0lw==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
