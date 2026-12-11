@@ -386,8 +386,8 @@ importers:
         specifier: 14.2.35
         version: 14.2.35(react-dom@18.2.0)(react@18.2.0)
       posthog-js:
-        specifier: 1.458.6
-        version: 1.458.6(@types/react@18.3.32)(react@18.2.0)
+        specifier: 1.458.7
+        version: 1.458.7(@types/react@18.3.32)(react@18.2.0)
       pretty-cache-header:
         specifier: 1.0.0
         version: 1.0.0
@@ -4298,11 +4298,11 @@ packages:
     engines: {node: '>=16'}
     dev: false
 
-  /@posthog/browser-common@0.16.3:
-    resolution: {integrity: sha512-xm9xT0BNDQNe6uqhAj/jeZ6ubeTDkzS4WG+7yg9benX469fy+vyyuS9AJm3KwHPMFcy3ZQKtQq954/Q9juM3ow==}
+  /@posthog/browser-common@0.16.4:
+    resolution: {integrity: sha512-XmaiMUa85PZ88P+l65oWxJKF7TTmJBgS7/+u7hlWopvhoN15UxrCZ1zlFAJxKQ3CfLHLm7f6OALOJj/GuiRlfw==}
     dependencies:
       '@posthog/core': 1.73.0
-      '@posthog/types': 1.428.1
+      '@posthog/types': 1.428.2
       dompurify: 3.5.1
       fflate: 0.4.8
       preact: 10.29.7
@@ -4313,11 +4313,11 @@ packages:
   /@posthog/core@1.73.0:
     resolution: {integrity: sha512-6yTdmJndp9E5xWzjOeuLErAFlxvEdQQGwgnmXcZKx/lAwrULKVYNLYGmVtYU1oaCQystfnP92lUdxHDANlQc0A==}
     dependencies:
-      '@posthog/types': 1.428.1
+      '@posthog/types': 1.428.2
     dev: false
 
-  /@posthog/types@1.428.1:
-    resolution: {integrity: sha512-Aq35UVDX/fUIlsfIYtau18Rn10ZCcNy9fEwkED6GfsvCjYn+VGE1EtXj/qZN+3RmBkltBxRAzNw2XTXgxuXD7Q==}
+  /@posthog/types@1.428.2:
+    resolution: {integrity: sha512-Kq5nLcQ6BZIaDms7hvKYBePVopuCaivYCVu0OWxjRetjav0jjoiYGLMJkRYd5rNDnmYhEoeQ3GWdVdK9z3u0pw==}
     dev: false
 
   /@prisma/adapter-planetscale@5.22.0(@planetscale/database@1.20.2):
@@ -13581,8 +13581,8 @@ packages:
       source-map-js: 1.3.0
     dev: true
 
-  /posthog-js@1.458.6(@types/react@18.3.32)(react@18.2.0):
-    resolution: {integrity: sha512-4jloCZA3tVe5XxGprFGs5LjUsHK4XKTHB6DSndYWsu+oqOaUdOjDSWRBFXefJYZqatUFQpcW4Rargat2yGzzvA==}
+  /posthog-js@1.458.7(@types/react@18.3.32)(react@18.2.0):
+    resolution: {integrity: sha512-DWuNoduaetUJlI20nRwXnb+qGrS/zVHDGBt74PO5JSaW4GWbMLDsu3VS+87OBOuVbfK8i7wZoBEHX6EOhk6g1A==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -13592,9 +13592,9 @@ packages:
       react:
         optional: true
     dependencies:
-      '@posthog/browser-common': 0.16.3
+      '@posthog/browser-common': 0.16.4
       '@posthog/core': 1.73.0
-      '@posthog/types': 1.428.1
+      '@posthog/types': 1.428.2
       '@types/react': 18.3.32
       core-js: 3.49.0
       dompurify: 3.5.1
