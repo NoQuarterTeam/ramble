@@ -16,7 +16,7 @@
     "@ramble/server-schemas": "workspace:*",
     "@ramble/server-services": "workspace:*",
     "@ramble/shared": "workspace:*",
-    "@trpc/server": "11.36.9",
+    "@trpc/server": "11.36.13",
     "@turf/bbox": "7.5.1",
     "@turf/center": "7.5.1",
     "@turf/helpers": "7.5.1",
